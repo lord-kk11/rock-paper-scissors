@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPS GAME</title>
+    <link rel="stylesheet" href="RPS.CSS" />
+  </head>
+  <body>
+    <div id="respond"></div>
+    <div id="won"></div>
+    <div class="hearts-container"></div>
+
+   <div id="gems">Gems:<span id="sc-1">0</span></div> 
+    <button id="buyheart">BUY HEART</button>
+    <button id ="reload">retry the game </button>
+
+    <div class="level">
+    
+    </div>
+
+    
+
+
+    <div id="user-and-com-container">
+    <div id="user-img" class="img"><img id="img-1" SRC="left hand rock.png"></div>
+    <div id="vs">VS</div>
+  
+    <div id="com-img" class="img"><img id="img-2" src="right hand rock.png"></div>
+
+  </div>
+  <div id="user-com-name">
+     <input id="user-input" value="" placeholder="Enter your Name" required><diV id="user-real-name"></diV>
+    <p id="com">Com</p>
+  </div>
+
+  <div id="intro-c">
+                                                   <button id="remove-help">!</button>
+    <p>Hello</P><p id="user-name"></p> 
+
+    <P id="enter-name">---Enter your name and comeback for the instructions---</P>
+
+
+     <P>When you click on any of the (rock,paper,scissors) buttton.</P>
+     <P>If the green color appears, you win the round and gain 10 gems.</P>
+     <P>If the red color appears, you lose the round lose 1 hearts.</P>
+     <P>If the yellow color appears, you both are draw.</P>
+     <P>If you have atleast 50gems, you can recover all your hearts.</P>
+     
+  </div>
+ 
+
+    <div id="b-container">
+      <button id ="button" class="b-1">rock</button>
+      <button id ="button" class="b-1">paper</button>
+      <button id ="button" class="b-1">scissors</button>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script type="module" src="RPS.JS"></script>
+  </body>
+</html>
